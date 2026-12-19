@@ -1,0 +1,29 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Containerfile
+      target: ${BUILD_TARGET:-builder}
+    container_name: gw-llm
+    working_dir: /app
+    ports:
+      - "8080:8080"
+    volumes:
+      - .:/app
+    command: tail -f /dev/null
+    environment:
+      - CGO_ENABLED=0
+    profiles:
+      - dev
+
+  production:
+    build:
+      context: .
+      target: production
+    container_name: go-app
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+    profiles:
+      - production
+

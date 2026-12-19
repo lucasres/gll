@@ -1,0 +1,18 @@
+# Descrição
+
+Vamos iniciar a leitura das envs, porém, quero ler inicialmente de um arquivo .env. Mas arquitetura deve ser feita via interface de leitor de env, onde podemos trocar depois 
+
+# Objetivos
+
+[ ] Criar interface de leitura de envs.
+[ ] Criar o primeito leitor, ele pode ser simples apenas lendo de um arquivo .env
+
+# Tarefas
+
+T001	Criar interface EnvReader	Concluído
+T002	Implementar DotEnvReader	Concluído
+T003	Implementar leitura do arquivo .env	Concluído
+T004	Implementar consulta por chave (Get)	Concluído
+T005	Criar .env.example	Pendente
+T006	Adicionar .env ao .gitignore	Pendente
+T007	Integrar leitor ao main.go	Concluído

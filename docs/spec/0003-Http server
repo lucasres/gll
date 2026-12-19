@@ -1,0 +1,15 @@
+# Descrição
+
+Implementar um servidor HTTP que seja compatível com a interface nativa do GO, e que seja o mais performático atualmente. 
+
+# Objetivos
+
+[x] Ajustar o main para iniciar o servidor HTTP
+[x] Iniciar uma rota de health
+
+# Tarefas
+
+T001	Ajustar main para iniciar servidor HTTP	Concluído
+T002	Criar servidor usando net/http	Concluído
+T003	Criar rota GET /health	Concluído
+T004	Retornar resposta JSON	Concluído

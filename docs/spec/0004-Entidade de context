@@ -1,0 +1,19 @@
+# Descrição
+
+Implementar uma entidade de contexto para armazenar informações que serão repassadas nas request. o projeto precisa de uma entidade base que irá armazenar o EnvReader para podemos tirar informações dele e passar para os handler do http
+
+# Objetivos
+
+[x] Criar a entidade base 
+[x] Criar um context base para a aplicação herdando do ctx.Background(ou melhor)
+[x] Ajustar o servidor http para que cada request ele inicie o context base derivado do context que o go gera para o http server
+
+# Tarefas
+
+T001	Criar entidade base app.Context	Concluído
+T002	Compor contexto com context.Context	Concluído
+T003	Injetar EnvReader no contexto	Concluído
+T004	Criar contexto raiz com context.Background()	Concluído
+T005	Configurar BaseContext do HTTP Server	Concluído
+T006	Criar contexto derivado por request	Concluído
+T007	Disponibilizar contexto aos handlers	Concluído

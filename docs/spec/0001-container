@@ -1,0 +1,11 @@
+# Container
+
+# Descrição
+
+Implementar um container que possa ser rodado com docker ou podman(preferencialmente), que sirva de ambiente de desenvolvimento,
+e prd. Posso usar o go mod init dentro do container para iniciar o projeto.
+
+# Tarefas
+
+[x] Criar o Containerfile na raiz do projeto
+[x] Docker compose para subir a aplicação mais fácil
