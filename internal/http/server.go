@@ -5,14 +5,15 @@ import (
 	"net"
 	"net/http"
 
-	"github.com/lucasres/gw-llm/internal/app"
-	"github.com/lucasres/gw-llm/internal/http/handlers"
+	"github.com/lucasres/gll/internal/app"
+	"github.com/lucasres/gll/internal/http/handlers"
 )
 
 func NewServer(ctx *app.Context, addr string) *http.Server {
 	mux := http.NewServeMux()
 
 	mux.HandleFunc("GET /health", handlers.Health)
+	mux.HandleFunc("/v1/deepseek/", handlers.DeepSeek)
 
 	return &http.Server{
 		Addr: ":" + addr,

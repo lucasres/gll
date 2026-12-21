@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"net/http"
 
-	"github.com/lucasres/gw-llm/internal/app"
+	"github.com/lucasres/gll/internal/app"
 )
 
 type HealthResponse struct {

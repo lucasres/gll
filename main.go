@@ -4,9 +4,9 @@ import (
 	"context"
 	"log"
 
-	"github.com/lucasres/gw-llm/internal/app"
-	"github.com/lucasres/gw-llm/internal/configs"
-	"github.com/lucasres/gw-llm/internal/http"
+	"github.com/lucasres/gll/internal/app"
+	"github.com/lucasres/gll/internal/configs"
+	"github.com/lucasres/gll/internal/http"
 )
 
 func main() {

@@ -1,0 +1,19 @@
+# Descrição
+
+Implementar dentro do nosso AppContext um método que gere provedores para o nosso código, o provedor de Client HTTP, deve gerar um cliente de HTTP que irá fazer as request que o nosso gateway vai fazer. A arquitetura pode ser basear no que o Keycloak faz com o Java.
+
+# Objetivos
+
+[ ] Criar um provedor de client http, deve ser feita uma Provider Interface para definir o contrato dele.
+[ ] Criar um factory para o provider de http
+[ ] Criar um método que gere provedores informando um Provider Interface, esse método deve ser feito no AppContext
+
+# Tarefas
+
+T001	Criar interface base Provider	Concluído
+T002	Criar interface Factory	Concluído
+T003	Implementar HTTPClientProvider	Concluído
+T004	Implementar HTTPClientFactory	Concluído
+T005	Criar AppContext.GetProvider()	Concluído
+T006	Implementar cache de providers	Concluído
+T007	Compartilhar providers entre requests	Concluído
